@@ -1,0 +1,12 @@
+name: CCTV
+version: '1.0'
+main: me.cctv.CCTV
+api-version: '26.3'
+commands:
+  cctv:
+    description: Camera aur Monitor lo
+    usage: /cctv
+    permission: cctv.give
+permissions:
+  cctv.give:
+    default: op
